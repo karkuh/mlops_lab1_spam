@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Data & Models (версіонуються через DVC)
+data/raw/*
+data/processed/*
+models/*.pkl
+models/*.joblib
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# MLOps
+mlruns/
+mlartifacts/
+
+# IDE
+.vscode/
+.idea/
